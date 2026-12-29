@@ -462,3 +462,9 @@ details p{margin-top:.6rem;color:var(--ink-soft);font-size:.89rem;line-height:1.
 .theme-toggle{margin-left:.3rem;padding:.3rem .55rem}
 @media (max-width:1180px){.topnav a{font-size:.78rem;padding:.4rem .4rem !important}}
 @media (max-width:1040px){.topnav{flex-wrap:wrap}}
+
+/* v3.8: header grows with its menu; on phones the menu is one swipeable row */
+@media (max-width:1040px){.topbar .wrap{height:auto;min-height:64px;padding-top:6px;padding-bottom:6px}}
+@media (max-width:700px){.topbar .wrap{flex-direction:column;align-items:stretch;gap:2px;min-height:0}
+.topbar .wordmark{white-space:nowrap}.topbar .wordmark .pipe{display:none}
+.topnav{flex-wrap:nowrap!important;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}.topnav::-webkit-scrollbar{display:none}.topnav>*{flex:0 0 auto}}
