@@ -21,14 +21,14 @@
    "close": "2026-11-30",
    "late_close": "2026-12-31",
    "state": "open",
-   "label": "Open · regular fee till 30 Nov 2026 · late fee till 31 Dec",
-   "status": "O"
+   "label": "Open with late fee · last date 31 Dec 2026 · through the school only",
+   "status": "R"
   },
   "result": {
    "label": "Expected Jul–Aug 2027 (2026 cycle: provisional 25 Jul, final 11 Aug)",
    "status": "E"
   },
-  "fee": "₹200 (entry ₹50 + exam ₹150); ₹125 for reserved categories / divyang in MSCERT-curriculum schools; +₹50 late (1–15 Dec), then +₹10/day (16–23 Dec) and +₹20/day (24–31 Dec). School affiliation ₹200/yr.",
+  "fee": "₹200 (entry ₹50 + exam ₹150); ₹125 for reserved categories / divyang in MSCERT-curriculum schools; late fee applies now, amount as per the revised MSCE notice. School affiliation ₹200/yr.",
   "eligibility": "Resident of Maharashtra studying in Std 4 or Std 7 in a recognised school (government, aided, unaided, permanently unaided or self-financed). Age on 1 June 2026: Std 4 ≤10 yrs (divyang ≤14); Std 7 ≤13 yrs (divyang ≤17). Over-age students may appear but receive no scholarship.",
   "cbse_note": "CBSE / ICSE / other-board students may appear; a separate state top-100 and district top-25 merit list with certificates is prepared for them, but no scholarship money is paid.",
   "pattern": [
@@ -71,7 +71,7 @@
    }
   ],
   "contact": "Helpline 9240275800 · puppsshelpdesk@gmail.com · Commissioner, MSCE, Survey 832-A, Shivajinagar, Pune 411004",
-  "last_verified": "2026-10-31"
+  "last_verified": "2026-12-29"
  },
  {
   "slug": "nmms-maharashtra",
@@ -86,7 +86,7 @@
   "subject": "Mental Ability (MAT) · Scholastic Aptitude (SAT)",
   "exam": {
    "date": "2026-12-20",
-   "label": "Sun 20 Dec 2026 · MAT 10:30–12:00 · SAT 1:30–3:00",
+   "label": "Held Sun 20 Dec 2026",
    "status": "O",
    "source": "MSCE notification no. 3916 dated 7 Sep 2026; press release 4816 dated 21 Oct 2026"
   },
@@ -98,8 +98,8 @@
    "status": "O"
   },
   "result": {
-   "label": "Expected first/second week of Feb 2027 (per MSCE information sheet)",
-   "status": "O"
+   "label": "Expected Feb 2027; answer key to be published on mscepune.in first",
+   "status": "E"
   },
   "fee": "₹120 regular (8 Sep–7 Oct); ₹240 late (8–14 Oct); ₹360 / ₹480 super-late (15–21 Oct). School affiliation ₹200/yr.",
   "eligibility": "Regular Class 8 student in a government, government-aided or local-body school in Maharashtra; parents' combined annual income below ₹3,50,000 (certificate for FY 2025-26); minimum 55% in Class 7 (50% for SC/ST).",
@@ -158,7 +158,7 @@
    }
   ],
   "contact": "020-29709396 · nmms.msce@gmail.com · Help desk 9240275801",
-  "last_verified": "2026-10-31"
+  "last_verified": "2026-12-29"
  },
  {
   "slug": "nmms-national",
@@ -178,9 +178,9 @@
    "source": "State notifications as reported; Maharashtra and Gujarat windows seen officially"
   },
   "registration": {
-   "state": "mostly closed",
-   "label": "Most state windows closed Sep–Oct 2026; Gujarat open till 5 Nov 2026 (SEB circular 30 Oct)",
-   "status": "O"
+   "state": "closed",
+   "label": "Closed in most states · check your state board",
+   "status": "R"
   },
   "result": {
    "label": "Jan–Mar 2027 by state; NSP scholarship application follows",
@@ -302,7 +302,7 @@
    }
   ],
   "contact": "National Scholarship Portal helpdesk 0120-6619540 · helpdesk@nsp.gov.in",
-  "last_verified": "2026-10-31"
+  "last_verified": "2026-12-29"
  },
  {
   "slug": "rajasthan-stse",
@@ -317,7 +317,7 @@
   "subject": "MAT · Language (LCT) · Scholastic (SAT)",
   "exam": {
    "date": "2026-11-22",
-   "label": "Sun 22 Nov 2026 · 9:00 AM–1:00 PM · all 41 district HQs",
+   "label": "Held Sun 22 Nov 2026",
    "status": "O",
    "source": "BSER notice सैल-7/STSE-2026/01 dated 14 Sep 2026 and STSE-2026 instruction booklet"
   },
@@ -365,7 +365,7 @@
    }
   ],
   "contact": "stse.bser@gmail.com · Control room 0145-2632866 / 2632867 / 2632868 · Dy Director (Exams) 0145-2425770",
-  "last_verified": "2026-10-31"
+  "last_verified": "2026-12-29"
  },
  {
   "slug": "delhi-mvpp",
@@ -380,19 +380,19 @@
   "subject": "MAT · SAT",
   "exam": {
    "date": "2026-11-21",
-   "label": "21 Nov 2026 (tentative — final order awaited)",
-   "status": "R",
+   "label": "Held Sat 21 Nov 2026",
+   "status": "O",
    "source": "DoE notification of 8 Sep 2026 as reported; 2025-26 circular F.No. DE.40(13)/Sc.Br/MVPP/2025/554-561 seen"
   },
   "registration": {
    "open": "2026-09-09",
    "close": "2026-10-05",
    "state": "closed",
-   "label": "Closed · 9 Sep–5 Oct 2026 (reported)",
+   "label": "Closed · 9 Sep–13 Oct 2026",
    "status": "R"
   },
   "result": {
-   "label": "Expected Feb 2027 (2025-26 result: 26 Feb 2026)",
+   "label": "Expected Feb 2027 · provisional answer key out on 22 Dec 2026 (edudel.nic.in)",
    "status": "E"
   },
   "fee": "Nil.",
@@ -422,7 +422,7 @@
    }
   ],
   "contact": "Science Branch, Directorate of Education, Old Secretariat, Delhi 110054",
-  "last_verified": "2026-10-31"
+  "last_verified": "2026-12-29"
  },
  {
   "slug": "tamil-nadu-cm-talent-search",
@@ -436,15 +436,15 @@
   "classes": "10",
   "subject": "Maths · Science · Social Science",
   "exam": {
-   "date": null,
-   "label": "Expected Jan 2027 (2025-26 exam: 31 Jan 2026)",
-   "status": "E",
+   "date": "2027-01-30",
+   "label": "Sat 30 Jan 2027",
+   "status": "R",
    "source": "Previous cycle as reported by DGE/press"
   },
   "registration": {
-   "state": "not yet open",
-   "label": "Expected Dec 2026 – Jan 2027 (2025-26: 18 Dec–12 Jan)",
-   "status": "E"
+   "state": "closed",
+   "label": "Closed · 14–28 Dec 2026 (extended from 24 Dec)",
+   "status": "R"
   },
   "result": {
    "label": "Expected May 2027 (2025-26 result: 13 May 2026)",
@@ -477,7 +477,7 @@
    }
   ],
   "contact": "Directorate of Government Examinations, DPI Campus, College Road, Chennai 600006",
-  "last_verified": "2026-10-31"
+  "last_verified": "2026-12-29"
  },
  {
   "slug": "kerala-cm-kids-lss-uss",
@@ -492,13 +492,13 @@
   "subject": "Language · English · Maths · EVS/Science · Social Science",
   "exam": {
    "date": null,
-   "label": "Expected late Feb 2027 (2026 exam: 26 Feb 2026)",
+   "label": "Expected Feb 2027 (2026 exam: 26 Feb 2026)",
    "status": "E",
    "source": "Previous cycle; Pareeksha Bhavan circulars 46872 and 49055 of Aug 2026"
   },
   "registration": {
    "state": "not yet open",
-   "label": "Expected Dec 2026 – Jan 2027 via schools (2026: 30 Dec–15/19 Jan)",
+   "label": "Expected Jan 2027 through schools (last cycle: 30 Dec–19 Jan)",
    "status": "E"
   },
   "result": {
@@ -532,7 +532,7 @@
    }
   ],
   "contact": "pareekshabhavanh@gmail.com · lssusshelpdesk@gmail.com · Pareeksha Bhavan, Poojappura, Thiruvananthapuram 695012",
-  "last_verified": "2026-10-31"
+  "last_verified": "2026-12-29"
  },
  {
   "slug": "gujarat-pse-sse",
@@ -547,17 +547,17 @@
   "subject": "Language & GK · Maths & Science",
   "exam": {
    "date": null,
-   "label": "Expected Nov–Dec 2026 (2025-26 exam: 29 Nov 2025) — 2026-27 notification not yet seen",
+   "label": "2026-27 date not found yet (last exam: 29 Nov 2025) · check sebexam.org",
    "status": "E",
    "source": "SEB notification of 24 Sep 2025 as reported"
   },
   "registration": {
    "state": "not yet open",
-   "label": "Expected Oct–Nov 2026 (2025-26: 1–15 Oct)",
+   "label": "No 2026-27 notification found as of 29 Dec 2026",
    "status": "E"
   },
   "result": {
-   "label": "Expected Dec 2026 – Jan 2027 (2025-26 result: 23 Dec 2025)",
+   "label": "To follow the 2026-27 notification",
    "status": "E"
   },
   "fee": "₹100 (nil for government, RMSA, model and tribal schools).",
@@ -582,7 +582,7 @@
    }
   ],
   "contact": "State Examination Board, Sector 21, Gandhinagar",
-  "last_verified": "2026-10-31"
+  "last_verified": "2026-12-29"
  },
  {
   "slug": "odisha-pathani-samanta-maths",
@@ -596,15 +596,15 @@
   "classes": "6 (Stage I) and 9 (Stage II)",
   "subject": "Mathematics",
   "exam": {
-   "date": null,
-   "label": "Expected Jan 2027 (2025-26 exam: 28 Jan 2026, 10:00–1:00)",
-   "status": "E",
+   "date": "2027-01-16",
+   "label": "Sat 16 Jan 2027",
+   "status": "R",
    "source": "Previous cycle as reported"
   },
   "registration": {
-   "state": "not yet open",
-   "label": "Expected Dec 2026 via headmaster (2025-26: 13–25 Dec)",
-   "status": "E"
+   "state": "closed",
+   "label": "Closed · 12–30 Nov 2026",
+   "status": "R"
   },
   "result": {
    "label": "Expected Feb 2027 (2025-26 result: 25 Feb 2026)",
@@ -632,6 +632,6 @@
    }
   ],
   "contact": "Board of Secondary Education, Odisha, Bajrakabati Road, Cuttack 753001",
-  "last_verified": "2026-10-31"
+  "last_verified": "2026-12-29"
  }
 ]
